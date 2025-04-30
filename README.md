@@ -7,7 +7,6 @@ Halo nama saya Fathur, saya adalah salah satu mahluk bumi yang bernafas mengguna
 
 
 
-- 🔭 I’m currently working with many [organizations](https://coconut.or.id/contact)
 - 🌱 I’m currently learning new things
 - 📫 How to reach me: [Instagram](https://www.instagram.com/faaathurrrr_/)
-- coconut 012
+
