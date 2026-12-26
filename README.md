@@ -1,3 +1,9 @@
+
+<p align="center">
+  <img src="assets/github-banner.png" width="100%" alt="Fathur - Network Engineering and Cyber Security">
+</p>
+
+
 # 👋 Hi, I'm Fathur!
 
 ### 🌐 Network & Cyber Security Enthusiast
@@ -51,6 +57,7 @@ I enjoy exploring network technologies, building practical labs, analyzing netwo
 - Security Operations
 
 ---
+
 
 ### 📫 Let's Connect!
 
