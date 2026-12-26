@@ -19,10 +19,11 @@
 
 ### 🚀 About Me
 
-I'm an Information Technology student passionate about **Computer Networking, Cyber Security, and IT Infrastructure**.
+I'm an IT graduate with a strong interest in Network Engineering, Cyber Security, and IT Infrastructure.
 
 I enjoy exploring network technologies, building practical labs, analyzing network traffic, and learning how to secure digital infrastructures.
 
+- 🎓 Information Technology Graduate.
 - 🌐 Interested in Network Engineering & Infrastructure.
 - 🔐 Exploring Cyber Security, Red Team & Blue Team.
 - 🐧 Learning Linux and Network Security.
@@ -51,7 +52,7 @@ I enjoy exploring network technologies, building practical labs, analyzing netwo
   <img src="https://skillicons.dev/icons?i=linux,bash" height="40" alt="Linux Bash" />
   <img src="https://cdn.simpleicons.org/parrotsecurity/15E0ED" height="40" alt="Parrot OS" />
   <img src="https://cdn.simpleicons.org/kalilinux/557C94" height="40" alt="Kali Linux" />
-  <img src="https://cdn.simpleicons.org/nmap/4B9CD3" height="40" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Nmap-Network_Scanner-4B9CD3?style=for-the-badge&logo=linux&logoColor=white" alt="Nmap" />
 </p>
 
 **⚙️ Development & Tools**
