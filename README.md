@@ -1,10 +1,5 @@
-
 <p align="center">
-  <img
-    src="assets/github-banner.png"
-    width="100%"
-    alt="Fathur Cybersecurity Network Command Center.png"
-  />
+  <img src="assets/github-banner.png" width="100%" alt="Fathur Cybersecurity Network Command Center">
 </p>
 
 # 👋 Hi, I'm Fathur!
