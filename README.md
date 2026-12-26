@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/Fathur046/Fathur046/main/assets/github-banner.png"
+    src="./assets/Fathur%20Cybersecurity%20Network%20Command%20Center.png"
     width="100%"
     alt="Fathur Cybersecurity Network Command Center"
   />
