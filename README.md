@@ -1,3 +1,4 @@
+
 <p align="center">
   <img
     src="./assets/Fathur%20Cybersecurity%20Network%20Command%20Center.png"
@@ -6,22 +7,27 @@
   />
 </p>
 
-# 👋 Hi, I'm Fathur!
+<h1 align="center">👋 Hi, I'm Fathur!</h1>
 
-### 🌐 Network & Cyber Security Enthusiast
+<h3 align="center">🌐 Network & Cyber Security Enthusiast</h3>
 
-I'm an Information Technology student passionate about **Computer Networking, Cyber Security, and IT Infrastructure**.
-
-I enjoy exploring network technologies, building practical labs, analyzing network traffic, and learning how to secure digital infrastructures.
+<p align="center">
+  Exploring networks, securing infrastructures, and continuously learning new technologies.
+</p>
 
 ---
 
 ### 🚀 About Me
 
+I'm an Information Technology student passionate about **Computer Networking, Cyber Security, and IT Infrastructure**.
+
+I enjoy exploring network technologies, building practical labs, analyzing network traffic, and learning how to secure digital infrastructures.
+
 - 🌐 Interested in Network Engineering & Infrastructure.
 - 🔐 Exploring Cyber Security, Red Team & Blue Team.
 - 🐧 Learning Linux and Network Security.
-- 🖧 Experienced in MikroTik network configuration and troubleshooting.
+- 🖧 Computer Networks Laboratory Assistant.
+- ⚙️ Experienced in MikroTik network configuration and troubleshooting.
 - 🔬 Interested in network monitoring and security analysis.
 - 📚 Always learning, experimenting, and building new things.
 
@@ -29,24 +35,37 @@ I enjoy exploring network technologies, building practical labs, analyzing netwo
 
 ### 🛠️ Tech Stack & Tools
 
-**Networking & Infrastructure**
+**🌐 Networking & Infrastructure**
 
-`MikroTik` `RouterOS` `VLAN` `DHCP` `NAT` `PPPoE` `Routing`
+<p align="left">
+  <img src="https://cdn.simpleicons.org/mikrotik/293239" height="40" alt="MikroTik" />
+  <img src="https://cdn.simpleicons.org/cisco/049FD9" height="40" alt="Cisco" />
+  <img src="https://cdn.simpleicons.org/wireshark/1679A7" height="40" alt="Wireshark" />
+  <img src="https://cdn.simpleicons.org/nodered/8F0000" height="40" alt="Node-RED" />
+  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=eclipse-mosquitto&logoColor=white" height="28" alt="MQTT" />
+</p>
 
-**Cyber Security**
+**🔐 Cyber Security & Operating Systems**
 
-`Linux` `Parrot OS` `Wireshark` `Nmap` `Network Security`
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,bash" height="40" alt="Linux Bash" />
+  <img src="https://cdn.simpleicons.org/parrotsecurity/15E0ED" height="40" alt="Parrot OS" />
+  <img src="https://cdn.simpleicons.org/kalilinux/557C94" height="40" alt="Kali Linux" />
+  <img src="https://cdn.simpleicons.org/nmap/4B9CD3" height="40" alt="Nmap" />
+</p>
 
-**Development & Tools**
+**⚙️ Development & Tools**
 
-`Python` `Git` `GitHub` `Docker` `MQTT`
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,docker,git,github,vscode" height="40" alt="Python Docker Git GitHub VSCode" />
+</p>
 
 ---
 
 ### 🎓 Certifications
 
-- MikroTik Certified Network Associate (MTCNA)
-- Google Cybersecurity Professional Certificate
+- 🏅 MikroTik Certified Network Associate (MTCNA)
+- 🏅 Google Cybersecurity Professional Certificate
 
 ---
 
@@ -56,16 +75,21 @@ I enjoy exploring network technologies, building practical labs, analyzing netwo
 - Network Security
 - Infrastructure Monitoring
 - Penetration Testing
+- Red Team & Blue Team Operations
 - Security Operations
 
 ---
 
-
 ### 📫 Let's Connect!
 
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/muh-fathur-hidayat/)
-
+<p align="left">
+  <a href="https://www.linkedin.com/in/muh-fathur-hidayat/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 
-*"Keep Learning, Keep Exploring, Keep Securing."* 🔐
+<p align="center">
+  <i>"Keep Learning, Keep Exploring, Keep Securing."</i> 🔐
+</p>
